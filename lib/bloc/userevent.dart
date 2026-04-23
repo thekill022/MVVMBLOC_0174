@@ -5,3 +5,9 @@ class NameChanged extends UserEvent {
 
   NameChanged(this.nama);
 }
+
+class EmailChanged extends UserEvent {
+  final String email;
+
+  EmailChanged(this.email);
+}
