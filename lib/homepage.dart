@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:mvvc_bloc/bloc/userevent.dart';
+import 'package:mvvc_bloc/bloc/userstate.dart';
 
 import 'bloc/userbloc.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -27,6 +28,17 @@ class HomePage extends StatelessWidget {
                 onChanged: (value) {
                   context.read<UserBloc>().add(EmailChanged(value));
                 },
+              ),
+
+              SizedBox(height: 20,),
+
+              BlocBuilder<UserBloc, UserState>(
+                  builder: (context, state) {
+                    return Text(
+                      "Halo, ${state.nama}..., is ${state.email} your electronic mail?",
+                      style: TextStyle(fontSize: 20),
+                    );
+                  }
               )
             ],
           ),
