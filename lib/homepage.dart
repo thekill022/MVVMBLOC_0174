@@ -8,6 +8,14 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text("MVVM With Bloc Example"),),
+      body: Padding(
+          padding: EdgeInsets.all(16),
+          child: Column(
+            children: [
+
+            ],
+          ),
+      ),
     );
   }
 }
